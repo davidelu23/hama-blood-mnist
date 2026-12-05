@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/
+build/
+*.egg-info/
+
+# IDE
+.idea/
+
+# Data / outputs
+data/
+standalone_out/
+*.pt
+*.pth
+*.ckpt
