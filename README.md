@@ -5,12 +5,12 @@ The metric is accuracy.
 
 ## Submissions
 
-Each submission is a standalone notebook in `src/hama_blood_mnist/`. You can paste it into a Kaggle GPU notebook and run it as is.
+Each submission has its own folder in `src/hama_blood_mnist/`, with a standalone notebook and a README that describes it. Each notebook can be pasted into a Kaggle GPU notebook and run it as is.
 
 | # | Notebook | Model | Input size | Epochs / fold | What changes |
 |---|----------|-------|-----------|---------------|--------------|
-| 01 | [submission-01.ipynb](src/hama_blood_mnist/submission-01.ipynb) | ResNeXt-50 32x4d (SWSL) | 224 px | 60 | Baseline: longer schedule |
-| 02 | [submission-02.ipynb](src/hama_blood_mnist/submission-02.ipynb) | ResNeXt-50 32x4d (SWSL) | 224 px | 40 | Same as 01 with a shorter schedule (~2/3 of the GPU time) |
+| 01 | [submission-01](src/hama_blood_mnist/submission-01/) | ResNeXt-50 32x4d (SWSL) | 224 px | 60 | Baseline: longer schedule |
+| 02 | [submission-02](src/hama_blood_mnist/submission-02/) | ResNeXt-50 32x4d (SWSL) | 224 px | 40 | Same as 01 with a shorter schedule (~2/3 of the GPU time) |
 
 ### Shared pipeline
 - ImageNet-pretrained timm backbone, fine-tuned on `train.npz` only (no external data).
